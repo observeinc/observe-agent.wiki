@@ -2,10 +2,10 @@
 
 If you want to build the agent packages/archives locally and then install them in a separate environment, you can use `goreleaser` to do so. 
 
-1. Install `goreleaser` if you haven't already.
+## 1. Install `goreleaser` if you haven't already.
 See [Installing Goreleaser](https://github.com/observeinc/observe-agent?tab=readme-ov-file#goreleaser)
 
-2. Create a snapshot build
+## 2. Create a snapshot build
 
 ```
 goreleaser release --prepare --clean --snapshot 
@@ -13,7 +13,7 @@ goreleaser release --prepare --clean --snapshot
 
 This should run and generate all the archives into a `/dist` folder. Within that folder find the package that fits your operating system and processor architecture. 
 
-3. Copy the package to your target and install it
+## 3. Copy the package to your target and install it
 
 ### Sandbox Instance (Ubuntu)
 You can copy the `.deb` file to your home dir on the cloud instance with the following command
