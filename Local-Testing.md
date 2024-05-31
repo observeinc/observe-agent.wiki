@@ -1,3 +1,15 @@
+# Running the agent locally
+
+You can build and run the agent locally with `go build`. The only wrinkle is that certain receivers and extensions might require elevated privileges to run properly. 
+
+### Linux
+For Linux, generally you need to assume the `observe-agent` user when running the agent. You also need to run the [`preinstall.sh`](https://github.com/observeinc/observe-agent/blob/main/packaging/linux/scripts/preinstall.sh) script to create and grant this user the correct permissions. Once you've run that, you can start the agent with the following command
+
+```
+sudo su -s /bin/sh observe-agent
+$ ./observe-agent start
+```
+
 # Building a snapshot 
 
 If you want to build the agent packages/archives locally and then install them in a separate environment, you can use `goreleaser` to do so. 
