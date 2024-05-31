@@ -5,8 +5,6 @@ If you want to build the agent packages/archives locally and then install them i
 1. Install `goreleaser` if you haven't already.
 See [Installing Goreleaser](https://github.com/observeinc/observe-agent?tab=readme-ov-file#goreleaser)
 
-1a. To enable msi builds, `brew install msitools`
-
 2. Create a snapshot build
 
 ```
